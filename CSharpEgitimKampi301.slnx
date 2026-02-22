@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CSharpEgitimKampi301.BusinessLayer/CSharpEgitimKampi301.BusinessLayer.csproj" Id="f6d026c8-bdf1-434c-827a-771ff7ff8034" />
+  <Project Path="CSharpEgitimKampi301.DataAccessLayer/CSharpEgitimKampi301.DataAccessLayer.csproj" Id="2a0e7392-2747-4543-a9bf-6d1444cac7aa" />
+  <Project Path="CSharpEgitimKampi301.EFProject/CSharpEgitimKampi301.EFProject.csproj" Id="2cb9f0b6-0d1e-4ed2-9e07-eaa82e28d821" />
+  <Project Path="CSharpEgitimKampi301.EntityLayer/CSharpEgitimKampi301.EntityLayer.csproj" Id="6a9d8796-ea1a-4f96-98d3-5bfb7ac329ba" />
+  <Project Path="CSharpEgitimKampi301.PresentationLayer/CSharpEgitimKampi301.PresentationLayer.csproj" Id="50469225-d2e1-4f7b-9bfd-ef8387f2d697" />
+</Solution>
